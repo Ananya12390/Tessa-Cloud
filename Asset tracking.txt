@@ -1,0 +1,30 @@
+PROJECT: SIMPLE ASSET MANAGER 
+
+1. UNDERSTANDING THE GOAL
+The client needs a digital "Check-in/Check-out" sheet. The 
+primary goal is to prevent equipment loss by keeping a 
+record of which employee has which piece of company gear.
+
+2. CREATIVE FREEDOMS
+- Name: SAM (Simple Asset Manager)
+- Scope: Initial focus is IT Hardware only (Laptops, Tablets, Monitors).
+- Branding: Using a simple Blue/White professional color scheme.
+
+3. ASSUMPTIONS
+- Users are trusted to enter data accurately.
+- Assets are tracked by a single "Company ID" tag.
+- No automated emails; admins will check the app for status updates.
+
+4. FEATURE LIST
+- Inventory View: A list of all items (Model, Serial Number, Status).
+- Staff View: A list of all employees and their assigned gear.
+- Update Status: A simple toggle to change an item from 'In Office' to 'With Employee'.
+- Basic Filter: View only 'Available' items to quickly see what is ready to be handed out.
+- Simple Notes: A text field on each asset to note scratches or issues.
+
+5. QUESTIONS FOR CLIENT
+- Do you have an existing list of assets in Excel to import?
+- Should the system track the date the item was given out?
+- Is there a "Due Date" for when items should be returned?
+- Do you need a login screen to protect the data?
+
